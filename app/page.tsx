@@ -53,12 +53,12 @@ export default function Home() {
       </nav>
 
       <section
-        className="relative isolate grid overflow-hidden md:grid-cols-[minmax(360px,42vw)_1fr]"
+        className="relative isolate grid overflow-hidden bg-[#EBEBEB] md:grid-cols-[minmax(360px,42vw)_1fr]"
         style={{ minHeight: `calc(100svh - ${NAV_HEIGHT}px)` }}
       >
         <video
           key={video.src}
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-[72%_50%]"
+          className="absolute bottom-0 right-0 z-0 h-auto w-4/5"
           autoPlay
           muted
           loop
@@ -67,7 +67,7 @@ export default function Home() {
           <source src={video.src} type="video/mp4" />
         </video>
 
-        <div className="flex min-h-[calc(100svh-72px)] items-center px-5 py-10 md:px-10 lg:px-16">
+        <div className="relative z-10 flex min-h-[calc(100svh-72px)] items-center px-5 py-10 md:px-10 lg:px-16">
           <div className="w-full max-w-[520px]">
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.28em] text-black/58">
               {video.eyebrow}
